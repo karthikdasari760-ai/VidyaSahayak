@@ -1,0 +1,6 @@
+{
+  "name": "vidyaSahayak",
+  "description": "Your Guide to Education, Scholarships & Success — Bilingual English & Telugu educational guidance for scholarships, college admissions, fee reimbursement, document checklists, FAQs, and AI voice assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
